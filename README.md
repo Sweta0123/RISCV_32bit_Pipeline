@@ -91,9 +91,4 @@ Processor core without instruction memory.
 
 ![RTL schematic](Assets/block_diagram.png)
 
-## Limitations
-- Timing and utilization exclude the instruction memory.
-- Input and output delays are not constrained.
-- Not yet tested on a physical FPGA board.
-- Not every supported instruction is covered by the testbench.
 
