@@ -57,7 +57,7 @@ The test program covers forwarding, a load-use stall and a taken branch.
 
 x6 stays 0 because the branch skips that instruction.
 
-![Waveform](Assets/vivado_waveform.png)
+![Waveform](waveform.png)
 
 ## FPGA Implementation Results
 Vivado 2018.1, Artix-7 xc7a35tcpg236-1 (speed grade -1)
@@ -71,7 +71,7 @@ Vivado 2018.1, Artix-7 xc7a35tcpg236-1 (speed grade -1)
 | Failing endpoints | 0 |
 | Estimated Fmax | about 104 MHz |
 
-![Timing summary](Assets/timing_summary.png)
+![Timing summary](timing_summary.png)
 
 Critical path: forwarding, ALU, branch decision, IF/ID clear
 (8.98 ns, 13 logic levels).
@@ -84,7 +84,7 @@ Critical path: forwarding, ALU, branch decision, IF/ID clear
 | Flip-flops | 1,382 | 41,600 | 3.32% |
 | Block RAM | 0 | 50 | 0% |
 
-![Utilization](Assets/utilization.png)
+![Utilization](utilization_summary.png)
 
 ## RTL Schematic
 Processor core without instruction memory.
@@ -97,5 +97,3 @@ Processor core without instruction memory.
 - Not yet tested on a physical FPGA board.
 - Not every supported instruction is covered by the testbench.
 
-## Note
-Built step by step with AI assistance.
